@@ -1,0 +1,17 @@
+- sofa
+- wood chairs
+- wood tables
+- cabinets (wood, and polished / smooth blocks)
+- kitchen side (wood, and polished / smooth blocks)
+- oven
+- fridge
+- draws (wood, and polished / smooth blocks)
+- light / ceiling fan
+- stool (sofa and wooden)
+- sink
+- toilet
+- AC
+- trash can
+- closets
+- kitchen decor (plates, forks, etc)
+- bar decor (drink platter, bar mats, etc)
