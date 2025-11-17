@@ -12,3 +12,4 @@
 - pots (tea, coffee, hot coco)
 - eggs
 - coconuts
+- drinks (coffee, tea, hotcoco, wines, beers)
