@@ -1,0 +1,4 @@
+- tents 
+- new campfires
+- telescope (exposure compat?)
+- picnic blankets (fancy carpet)
