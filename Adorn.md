@@ -1,0 +1,3 @@
+- chandelier
+- candles (tall, wide, soul)
+- lamps (wall and floor)
