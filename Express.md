@@ -3,3 +3,4 @@
 - luggage carrier
 - panto-graph
 - steam engine fireplace hatch
+- cab gates
